@@ -1,0 +1,22 @@
+@use "./variables" as *;
+
+@mixin btn($padding) {
+   
+        width: max-content;
+        padding: $padding;
+        border: none;
+        cursor: pointer;
+        background-color: white;
+        border: 1px solid $LightGreen;
+        color: teal;
+        border-radius: $borderRadius;
+
+
+        &:hover {
+            border: 1px solid white;
+            background-color: $LightGreen;
+            color: black;
+            font-weight: 400;
+        }
+    
+}

@@ -1,0 +1,77 @@
+@use "../../styles/variables" as *;
+
+.navbar {
+
+    .navbar-container {
+        padding: 10px 0px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .navbar-logo {
+            img {
+                width: 120px;
+            }
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            .navbar-links_link {
+                text-decoration: none;
+                color: inherit;
+
+                h6 {
+                    font-size: 16px;
+                    font-weight: 300;
+                    cursor: pointer;
+                }
+
+            }
+
+            span {
+                cursor: pointer
+            }
+
+            .navbar-username {
+                font-weight: 700;
+                color: teal;
+                font-size: 25px;
+            }
+
+            .navbar-login {
+                text-decoration: none;
+                font-weight: 500;
+                font-size: 18px;
+
+
+            }
+
+            .navbar-write {
+                cursor: pointer;
+                background-color: $LightGreen;
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 300;
+
+
+                &:hover {
+                    background-color: white;
+                    color: teal;
+                    border: 1px solid teal;
+                }
+
+                a {
+                    text-decoration: none;
+                    color: inherit;
+                }
+            }
+        }
+    }
+}

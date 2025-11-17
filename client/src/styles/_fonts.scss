@@ -1,0 +1,29 @@
+/* PT Sans */
+@font-face {
+  font-family: 'PT Sans';
+  src: url('./fonts/PT_Sans/PTSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'PT Sans';
+  src: url('./fonts/PT_Sans/PTSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Oswald */
+@font-face {
+  font-family: 'Oswald';
+  src: url('./fonts/Oswald/Oswald-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Oswald';
+  src: url('./fonts/Oswald/Oswald-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
